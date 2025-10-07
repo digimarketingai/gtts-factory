@@ -195,7 +195,7 @@ def launch_gradio_app():
     )
 
     # Launch the app
-    iface.launch()
+    iface.launch(share=True)
 
 
 # --- Main Execution ---
